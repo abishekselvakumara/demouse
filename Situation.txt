@@ -1,0 +1,18 @@
+Situation
+Good morning sir, I am Abishek from KSR College of Technology, Tiruchengode. I am pursuing my B.Tech in Information Technology, currently in my final year. I have always been a tech-curious person, which made me explore multiple domains like cloud, web, and design.
+
+Task
+My goal has been to strengthen my technical foundation while also gaining hands-on project and internship experiences. I wanted to understand how modern technologies like cloud infrastructure, full-stack development, and data visualization are applied in real-world projects.
+
+Action
+
+I became a Google Certified Associate Cloud Engineer, which gave me practical insights into how large amounts of data are managed on the cloud.
+
+I completed two internships: one as a Frontend Developer, where I worked on a real-time project called Idea Lab—a collaborative web platform to schedule college machinery and labs; and another in Cloud Security at Zscaler through the Eduskills platform, where I was trained on their security platform.
+
+Alongside, I improved my skills in Java, React, SQL, Firebase, GitHub, and Power BI, and I also started learning UI/UX design using Figma and Canva.
+
+Beyond academics, I actively participated in hackathons like SIH 2024, where my team reached the semifinals. I also served as a member of ZITA, organizing events such as 24/7 hackathons and alumni–student meets.
+
+Result
+Through these experiences, I have developed strong technical expertise, leadership qualities, and teamwork skills. I am confident in adapting to new technologies quickly and contributing effectively in both technical and collaborative environments.
